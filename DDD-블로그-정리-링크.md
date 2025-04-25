@@ -1,1 +1,0 @@
-[Chapter 1. 도메인 모델 시작하기](https://ksuju.tistory.com/178)
